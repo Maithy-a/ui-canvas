@@ -21,11 +21,8 @@ const page = async () => {
   return (
 
     < div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20" >
-
       <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-
         <div className="card-group">
-
           {profiles.map((profile) => (
             <ProfileCard
               key={profile._id?.toString()}
@@ -37,18 +34,6 @@ const page = async () => {
               podiums={profile.podiums}
             />
           ))}
-
-          {projects.map((project) => (
-            <ProjectCard
-              key={project._id?.toString()}
-              projectLink={project.projectLink}
-              name={project.name}
-              description={project.description}
-              techStack={project.techStack}
-              imageUrl={project.imageUrl}
-            />
-          ))
-          }
 
           {products.map((product) => (
             <ProductCard
@@ -74,7 +59,18 @@ const page = async () => {
               imageUrl={user.imageUrl}
             />
           ))}
-
+          
+          {projects.map((project) => (
+            <ProjectCard
+              key={project._id?.toString()}
+              projectLink={project.projectLink}
+              name={project.name}
+              description={project.description}
+              techStack={project.techStack}
+              imageUrl={project.imageUrl}
+            />
+          ))
+          }
         </div>
       </main>
 

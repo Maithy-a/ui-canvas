@@ -47,7 +47,7 @@ const ProfileCard = ({
 
                 <Button
                     variant="secondary"
-                    className="rounded-full border border-gray-300 px-5 py-1 flex items-center gap-1 hover:border-lime-600 hover:text-lime-600 transition-colors duration-300"
+                    className="rounded-full border bg-lime-600  text-white border-lime-600 shadow-md w-3/5 flex items-center gap-1 hover:border-lime-600 hover:text-lime-600 transition-colors duration-500 cursor-pointer"
                 >
                     Follow
                     <IconPlus className="w-3 h-3" />

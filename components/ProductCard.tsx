@@ -13,7 +13,6 @@ const ProductCard = ({
 }: ProductCardProps) => {
     return (
         <div className="bg-white rounded-4xl border border-gray-200 shadow-md w-[300px] overflow-hidden">
-
             <div className="relative">
                 <Image
                     src={imageUrl}
@@ -23,10 +22,10 @@ const ProductCard = ({
                     className="object-cover rounded-3xl w-full h-[280px] hover:brightness-90 transition duration-300 ease-in-out cursor-pointer"
                 />
 
-                <span className="absolute top-2 right-2 bg-white/90 backdrop-blur-sm text-black rounded-xl px-3 py-1 text-sm font-semibold shadow-sm">
+                <span className="absolute top-3 right-3 bg-white/70 text-black rounded-3xl px-3 py-1 text-sm font-semibold shadow-sm">
                     ${price}
                 </span>
-
+                
                 <div className="absolute w-full bottom-0 text-sm text-center bg-teal-800/85 p-2 text-white rounded-b-3xl">
                     Free Delivery until{" "}
                     {new Date(deliveryEnd).toLocaleDateString(undefined, {
